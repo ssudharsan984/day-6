@@ -1,23 +1,37 @@
-import logo from './logo.svg';
-import './App.css';
+/*import React, { useState } from "react";
 
 function App() {
+  const [num, setNum] = useState(12);  // FIX 1 → useState
+  const [light, setLight] = useState(false);
+
+  const increase = () => setNum(num + 1);   // FIX 2 → function defined
+  const decrease = () => setNum(num - 1);   // FIX 3 → correct spelling + function defined
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      {num}
+      <br /><br />
+      <button onClick={increase}>Increase</button>
+      <button onClick={decrease}>Decrease</button>
+    </div>
+  );
+}
+
+export default App;*/
+import React, { useState } from "react";
+
+function App() {
+  const [num, setNum] = useState(["value1", "value2","value3"]);
+  return (
+    <div>
+      <ul>
+        {num.map((e,i)=>{
+
+        return (
+          <li key={i}>{e}</li>
+        )
+        })}
+      </ul>
     </div>
   );
 }
